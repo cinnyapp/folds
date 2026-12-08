@@ -1,4 +1,4 @@
-# Folds
+# Folds test
 
 <a href="https://npmjs.com/package/folds">
         <img alt="Npm package" src="https://img.shields.io/npm/v/folds?label=folds&logo=npm&style=social"></a>
